@@ -1,0 +1,13 @@
+- [ ] Matrix multiplication
+    - [ ] Control flow is independent from data flow
+- [ ] Mergesort
+    - [ ] Control flow is very dependent on data flow
+- [ ] MD5 checksum
+    - [ ] Partial dependency: operation differs based on input value
+    - [ ] Used in validating correct
+- [ ] Graph search algorithm: DFS/BFS
+    - [ ] Control flow changes based on if result found
+    - [ ] Useful for frame transformations, light-time aberration transforms, etc.
+- [ ] Fast fourier transform
+    - [ ] Control flow and data flow dependent (memoization)
+    - [ ] Compute-heavy
