@@ -1,9 +1,0 @@
-- [ ] parity bits location will be important
-- [ ] benchmark heat generation from memory ECC
-- [ ] understand challenges more
-    - [ ] when do read and write checksums?
-    - [ ] how to efficiently implement erasure algorithm in software?
-- [ ] how to motivate use case, since ECC memory is cheap already?
-- [ ] is lower-precision good enough? if so why not 
-- [ ] how good is hardware support for ECC memory? i.e. how does ECC respond to radiation errors
-- [x] summarize reviews in a google sheet (group by concern)
