@@ -1,0 +1,20 @@
+- [ ] no ground truth, use a simple model to debug, so just ellipticenvelope/smth?
+    - [ ] look at number of cores being used and frequency of these cores as baseline
+- [ ] energy profile based on instruction usage?
+    - [x] Simha has a paper on detecting malware with energy usage
+- [x] Check if we want Yonatan letter for grant
+- [x] CryptoSat board has current and voltage measurement built in already
+- [x] Send data collection script to Yonatan
+    - [x] need to rewrite to use new INA1221 chip
+- [x] HotNets
+    - [x] Goal: eliminate the need for radiation-hardened hardware
+        - [x] talk about SELs before talking about SEEs
+        - [x] even nasa launched into mars unhardened hardware
+        - [x] cut more intro text 
+        - [x] reduce focus on Artemis mission
+    - [x] focus more on LEO
+    - [x] networking community already exposed to solar storms -> what can we do?
+    - [x] start with SEL and then talk about SEUs
+- [x] waiting on snapdragon measurements from M20 HBS
+    - [x] maybe an SEL did already happen, but we would have no way to tell from the data?
+- [x] email josh, cc gerik again about access to HCE data
