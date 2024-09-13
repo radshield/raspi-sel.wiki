@@ -1,0 +1,47 @@
+- [x] talk about latchups first to no longer need to talk about heat generation
+- [x] bring up solar panel power issue
+- [x] point out latchup physically and talk about how it’s noisy
+
+- [x] graph elaboration
+    - [x] x axis
+    - [x] y axis
+    - [x] slide titles
+    - [x] show key takeaways of graphs on the slides
+- [x] improve motivation: Solar Superstorms
+    - [x] look at video on ACM DL (short video)
+- [x] fix flat intonation
+- [x] Pauses between slide still gotta be longer
+- [x] At the end. “ready to answer questions”
+- [x] Answering questions
+    - [x] Repeat questions being asked
+    - [x] More than two round-trip questions: “let’s discuss this offline”
+    - [x] Add GitHub links?
+- [x] conclusion
+    - [x] future work
+    - [x] cool ideas to work on in the future
+- [x] add an outline slide about what we’re talking about
+- [x] emphasize looking at the main ideas
+- [x] elaborate on terms for control-flow integrity
+- [x] key insight, change pitch: emphasize the black-box thing more
+    - [x] “we’ll talk about concrete examples later”
+- [x] make the opening better introduce urself and work briefly
+    - [x] this is a joint work between…
+- [x] focus one idea for each SEL/SEU
+    - [x] drop out the ECC parts, add a “read our paper for details” on other systems
+    - [x] dependencies between data/control flow -> catch the subset
+    - [x] just primarily about the control flow
+- [x] explain anything being shown in the slides
+    - [x] especially for graphs, explain x and y axes and what lines are
+- [x] use a single graph for SEL explanation and explain more about the graph
+
+- [x] Pause for ~3 seconds during each slide
+- [x] Change titles to highlight key points
+- [x] Explain why heat and energy generation is bad
+- [x] Cut down on floating-point stuff (reduce specificity of approach sections)
+- [x] Be more assertive -> a protects b (don’t convey doubt with “should be” etc.)
+- [x] Emphasize key insight of prior work treating as black-box earlier right after
+    - [x] Solutions are just examples
+- [x] DSP: talk about how most applications/flight software don’t use the DSP functions
+- [x] Talk about curve with data about increase percentage
+
+- [x] ask SNL for feedback
